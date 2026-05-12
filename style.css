@@ -44,3 +44,8 @@ button:hover {
 button:active {
   background: #004080;
 }
+
+button:disabled {
+  background: #cccccc;
+  cursor: not-allowed;
+}
