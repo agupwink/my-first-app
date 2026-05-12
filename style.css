@@ -39,4 +39,8 @@ button {
 
 button:hover {
   background: #0056b3;
+} 
+
+button:active {
+  background: #004080;
 }
